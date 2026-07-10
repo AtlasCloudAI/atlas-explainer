@@ -1,0 +1,23 @@
+{
+  "topic": "The shipping container — how one steel box rebuilt the global economy",
+  "width": 1280,
+  "height": 720,
+  "aspect_ratio": "16:9",
+  "video_model": "google/gemini-omni-flash/text-to-video",
+  "voice_id": "leo",
+  "tts": { "language": "en" },
+  "bgm_prompt": "warm minimal documentary underscore, felt piano and light plucked strings, curious optimistic mood, steady 95bpm, instrumental, no vocals",
+  "title_lines": ["THE BOX THAT", "ATE THE WORLD"],
+  "title_sub": "AN ATLAS EXPLAINER",
+  "end_main": "MADE ON ATLAS CLOUD",
+  "end_rows": ["gemini-omni-flash · xai-tts · minimax-music", "one prompt in — explainer out · atlascloud.ai"],
+  "style_block": "Handcrafted paper-cutout stop-motion diorama, layered cardboard and construction paper with visible cut edges and paper texture, soft studio lighting, gentle stop-motion animation, muted documentary palette of kraft beige with deep-navy and brick-red accents, premium Vox-style explainer aesthetic. Strictly no on-screen text, no letters, no numbers, no captions, no logos, no watermarks anywhere in the frame. Audio: subtle ambient paper rustle and soft foley only — absolutely no speech, no human voice, no narration, no music.",
+  "scenes": [
+    { "id": 0, "headline": "THE BOX", "narration": "This plain steel box doesn't look like much, but it quietly rebuilt the world economy.", "visual": "A single corrugated shipping container made of cut paper stands center stage on a kraft-paper platform, a warm spotlight slowly brightening over it, gentle slow push-in, tiny paper ocean waves rippling along the bottom edge." },
+    { "id": 1, "headline": "BEFORE 1956", "narration": "Loading a ship once took an army of dockworkers days, one sack and crate at a time.", "visual": "A bustling 1950s paper harbor: tiny paper dockworkers carry sacks and crates up narrow gangplanks onto an old paper cargo ship, cluttered barrels on the dock, slow sideways tracking shot." },
+    { "id": 2, "headline": "ONE IDEA", "narration": "Then a trucker asked a simple question: why not pack everything into one standard box?", "visual": "A paper flatbed truck at the dock, a tall paper gantry crane lifting a single brick-red container over a waiting ship, a yellow cut-paper starburst popping behind it, playful stop-motion energy." },
+    { "id": 3, "headline": "COSTS COLLAPSE", "narration": "Shipping costs fell by more than ninety percent, and suddenly distance almost stopped mattering.", "visual": "A flat-lay paper-cut world map on deep-navy paper ocean, bright red yarn shipping routes spreading between continents, tiny paper container ships gliding along the routes, slow drift from above." },
+    { "id": 4, "headline": "EVERYTHING", "narration": "Today this system moves hundreds of millions of boxes a year, carrying almost everything you own.", "visual": "An enormous papercraft container port at golden hour, colorful paper containers stacked like toy blocks, giant paper cranes loading a mega ship, tiny trucks weaving between stacks, slow majestic aerial glide." },
+    { "id": 5, "headline": "JUST A BOX", "narration": "The inventions that change the world aren't always glamorous; sometimes they're just a box.", "visual": "Camera slowly pulls back from a single glowing brick-red paper container until a whole handcrafted paper globe is revealed, wrapped in faint red yarn routes, warm soft light, contemplative ending." }
+  ]
+}

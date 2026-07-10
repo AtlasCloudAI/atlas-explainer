@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+# generated per-project video output (users render into their own dirs)
+out/
+**/out/
